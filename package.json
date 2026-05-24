@@ -1,0 +1,38 @@
+{
+  "name": "@fanar-app/fanar-browser",
+  "version": "0.1.0",
+  "description": "Fanar debug client for the browser — script tag or ES module",
+  "license": "MIT",
+  "keywords": ["debug", "fanar", "browser", "devtools"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fanar-app/fanar-browser.git"
+  },
+  "homepage": "https://fanar-app.github.io/docs/browser/",
+  "bugs": {
+    "url": "https://github.com/fanar-app/fanar-browser/issues"
+  },
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
